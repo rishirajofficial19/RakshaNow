@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RakshaNow - Report Emergency</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+Devanagari:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#061423",
+                    "inverse-primary": "#ba1a20",
+                    "inverse-surface": "#d6e4f9",
+                    "error-container": "#93000a",
+                    "surface-tint": "#ffb3ac",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "on-error": "#690005",
+                    "surface-container-highest": "#283646",
+                    "on-secondary": "#003921",
+                    "on-primary-fixed": "#410003",
+                    "surface": "#061423",
+                    "surface-container": "#132030",
+                    "on-surface-variant": "#e4beba",
+                    "on-primary-fixed-variant": "#930010",
+                    "surface-container-high": "#1e2b3b",
+                    "secondary-fixed": "#92f7be",
+                    "primary-container": "#d32f2f",
+                    "tertiary-container": "#c54144",
+                    "on-surface": "#d6e4f9",
+                    "on-tertiary": "#68000f",
+                    "surface-container-lowest": "#020f1e",
+                    "on-primary-container": "#fff2f0",
+                    "secondary": "#76daa3",
+                    "surface-bright": "#2d3a4a",
+                    "on-secondary-fixed": "#002111",
+                    "background": "#061423",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#8c1520",
+                    "secondary-fixed-dim": "#76daa3",
+                    "tertiary-fixed-dim": "#ffb3b0",
+                    "secondary-container": "#038051",
+                    "primary": "#ffb3ac",
+                    "on-secondary-container": "#d2ffe0",
+                    "outline-variant": "#5b403d",
+                    "on-tertiary-container": "#fff1f0",
+                    "on-primary": "#680008",
+                    "on-background": "#d6e4f9",
+                    "outline": "#ab8985",
+                    "on-tertiary-fixed": "#410006",
+                    "tertiary-fixed": "#ffdad8",
+                    "tertiary": "#ffb3b0",
+                    "error": "#ffb4ab",
+                    "inverse-on-surface": "#243141",
+                    "primary-fixed": "#ffdad6",
+                    "surface-variant": "#283646",
+                    "surface-container-low": "#0f1c2c",
+                    "on-secondary-fixed-variant": "#005232"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans", "Noto Sans Devanagari"],
+                    "body": ["Plus Jakarta Sans", "Noto Sans Devanagari"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #061423;
+            color: #d6e4f9;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col min-h-screen">
+<!-- Top Navigation Anchor (Manual Implementation based on TopAppBar JSON) -->
+<header class="bg-[#061423] flex flex-row items-center px-4 w-full justify-between h-[52px] sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<button class="text-[#ffb3ac] opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold tracking-tight text-[#ffb3ac] text-lg">Report Emergency</h1>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#ffb3ac]">more_vert</span>
+</div>
+</header>
+<main class="flex-1 px-5 pt-4 pb-24 overflow-y-auto">
+<!-- GPS Status Bar -->
+<div class="flex items-center gap-3 py-3 px-4 bg-surface-container rounded-xl mb-8 border border-outline-variant/10">
+<div class="relative flex items-center justify-center">
+<div class="w-3 h-3 bg-secondary rounded-full"></div>
+<div class="absolute w-3 h-3 bg-secondary rounded-full animate-ping opacity-60"></div>
+</div>
+<p class="text-sm font-medium text-secondary tracking-wide">Location captured</p>
+<div class="ml-auto text-[10px] uppercase font-bold text-slate-500 tracking-tighter">GPS Active</div>
+</div>
+<!-- Multi-language Prompt Card -->
+<div class="mb-8">
+<div class="flex flex-col gap-1 mb-6">
+<h2 class="text-2xl font-extrabold text-on-surface tracking-tight">Tell us what's happening</h2>
+<p class="text-slate-400 text-sm leading-relaxed">Your report will be shared with the rapid response team immediately.</p>
+</div>
+<!-- Multiline TextInput -->
+<div class="space-y-2">
+<div class="relative">
+<textarea class="w-full h-[160px] bg-[#111D35] border-[#2A3F6F] border rounded-2xl p-4 text-on-surface placeholder:text-slate-500 focus:ring-2 focus:ring-primary focus:border-transparent transition-all resize-none font-body leading-[1.6]" placeholder="अपनी समस्या यहाँ लिखें... Describe the situation here... ਆਪਣੀ ਸਥਿਤੀ ਬਾਰੇ ਦੱਸੋ..."></textarea>
+<div class="absolute bottom-4 right-4 bg-surface-container-highest/80 px-2 py-1 rounded text-[11px] font-bold text-slate-400 tracking-widest">
+                        0 / 500
+                    </div>
+</div>
+<div class="flex justify-between items-center px-1">
+<span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Incident Details</span>
+<button class="flex items-center gap-1 text-[10px] font-bold text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">mic</span> Voice Input
+                    </button>
+</div>
+</div>
+</div>
+<!-- Landmark Input Section -->
+<div class="mb-10">
+<div class="flex flex-col gap-4">
+<label class="text-[11px] font-bold text-slate-400 uppercase tracking-[0.2em] px-1">Nearby Landmark (Optional)</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-slate-400 text-xl">location_on</span>
+<input class="w-full h-[52px] bg-surface-container-lowest border-none rounded-xl pl-12 pr-4 text-on-surface focus:bg-surface-container-high transition-colors" placeholder="e.g. Near Metro Pillar 142" type="text"/>
+</div>
+</div>
+</div>
+<!-- Contextual Help / Editorial Section -->
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 rounded-2xl bg-surface-container-high flex flex-col gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">shield</span>
+<p class="text-[12px] font-bold leading-tight text-on-surface">Encrypted Data Transmission</p>
+</div>
+<div class="p-4 rounded-2xl bg-surface-container-high flex flex-col gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">emergency_share</span>
+<p class="text-[12px] font-bold leading-tight text-on-surface">Auto-Broadcasting Activated</p>
+</div>
+</div>
+</main>
+<!-- Fixed Bottom Action Area -->
+<div class="fixed bottom-0 left-0 w-full p-4 bg-gradient-to-t from-surface via-surface to-transparent pt-10">
+<button class="w-full h-[52px] bg-gradient-to-r from-primary to-primary-container rounded-2xl flex items-center justify-center gap-3 text-on-primary-container font-extrabold tracking-tight shadow-xl active:scale-95 transition-transform">
+            Submit Report
+            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Background Decorative Elements -->
+<div class="fixed top-0 right-0 -z-10 w-64 h-64 bg-primary/5 rounded-full blur-[100px]"></div>
+<div class="fixed bottom-20 left-0 -z-10 w-48 h-48 bg-secondary/5 rounded-full blur-[80px]"></div>
+</body></html>

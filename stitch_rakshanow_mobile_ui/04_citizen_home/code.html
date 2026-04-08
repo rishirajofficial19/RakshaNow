@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RakshaNow - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+Devanagari:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#061423",
+                    "inverse-primary": "#ba1a20",
+                    "inverse-surface": "#d6e4f9",
+                    "error-container": "#93000a",
+                    "surface-tint": "#ffb3ac",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "on-error": "#690005",
+                    "surface-container-highest": "#283646",
+                    "on-secondary": "#003921",
+                    "on-primary-fixed": "#410003",
+                    "surface": "#061423",
+                    "surface-container": "#132030",
+                    "on-surface-variant": "#e4beba",
+                    "on-primary-fixed-variant": "#930010",
+                    "surface-container-high": "#1e2b3b",
+                    "secondary-fixed": "#92f7be",
+                    "primary-container": "#d32f2f",
+                    "tertiary-container": "#c54144",
+                    "on-surface": "#d6e4f9",
+                    "on-tertiary": "#68000f",
+                    "surface-container-lowest": "#020f1e",
+                    "on-primary-container": "#fff2f0",
+                    "secondary": "#76daa3",
+                    "surface-bright": "#2d3a4a",
+                    "on-secondary-fixed": "#002111",
+                    "background": "#061423",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#8c1520",
+                    "secondary-fixed-dim": "#76daa3",
+                    "tertiary-fixed-dim": "#ffb3b0",
+                    "secondary-container": "#038051",
+                    "primary": "#ffb3ac",
+                    "on-secondary-container": "#d2ffe0",
+                    "outline-variant": "#5b403d",
+                    "on-tertiary-container": "#fff1f0",
+                    "on-primary": "#680008",
+                    "on-background": "#d6e4f9",
+                    "outline": "#ab8985",
+                    "on-tertiary-fixed": "#410006",
+                    "tertiary-fixed": "#ffdad8",
+                    "tertiary": "#ffb3b0",
+                    "error": "#ffb4ab",
+                    "inverse-on-surface": "#243141",
+                    "primary-fixed": "#ffdad6",
+                    "surface-variant": "#283646",
+                    "surface-container-low": "#0f1c2c",
+                    "on-secondary-fixed-variant": "#005232"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .sos-pulse-1 { animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        .sos-pulse-2 { animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite 1s; }
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.4; }
+            100% { transform: scale(1.6); opacity: 0; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-[60] bg-[#132030] flex flex-row items-center px-4 w-full justify-between h-[52px]">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[#ffb3ac]">menu</span>
+</button>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold tracking-tight text-xl font-extrabold text-[#ffb3ac] tracking-tighter">RakshaNow</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ffb3ac]">search</span>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="pt-[52px] pb-[90px] min-h-screen px-6">
+<!-- Subtle Red Separator - Implementation from Prompt -->
+<div class="h-[1px] w-full bg-primary-container/30 -mx-6 mb-8"></div>
+<!-- Greeting Card -->
+<section class="mb-10 mt-4 flex justify-between items-start">
+<div class="space-y-1">
+<h2 class="text-[17px] font-bold text-on-primary-fixed">Good Morning, Rahul</h2>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_8px_rgba(118,218,163,0.6)]"></span>
+<span class="text-[11px] font-bold uppercase tracking-widest text-secondary">GPS Active</span>
+</div>
+</div>
+<div class="w-12 h-12 rounded-2xl overflow-hidden bg-surface-container-high border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a professional young South Asian man with a friendly expression in a modern office environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaa19mbc-s7-wwAN2jZFT8xxTspnF9xMPJPmtCpRZ8Zpro_LrIIlmGzsbyGX53L96o8kcBfOKIH_eqDb8sb80QF7G7gKxW9qJkxrOrBHBhiGnpara2sL6XoSGt-ibt991W4LVIc5xkRc-q8Bkwt6bCNWY9ESiw16UOqp2HKCPFb7j_2_IGi26QC9b2sTNWhXK57ksFLyPmZrU7YpoEYbDJJMHxp3Y5Rzip6WhdOTwmCC44xrGXqZZmEaPq0TcmflSYZ6icoaLvdUg"/>
+</div>
+</section>
+<!-- SOS Button Section -->
+<section class="relative flex flex-col items-center justify-center py-12">
+<!-- Concentric Pulse Rings -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="sos-pulse-1 absolute w-[240px] h-[240px] rounded-full border border-primary-container/20"></div>
+<div class="sos-pulse-2 absolute w-[300px] h-[300px] rounded-full border border-primary-container/10"></div>
+<div class="absolute w-[190px] h-[190px] rounded-full bg-primary-container/5"></div>
+</div>
+<!-- Primary SOS Button -->
+<button class="relative z-10 w-[165px] h-[165px] rounded-full bg-gradient-to-br from-primary-container to-[#ba1a20] flex items-center justify-center shadow-[0_12px_40px_rgba(211,47,47,0.4)] active:scale-95 transition-transform duration-200">
+<span class="text-[52px] font-extrabold text-on-primary-container tracking-tighter">SOS</span>
+</button>
+<p class="mt-12 text-sm font-semibold text-primary/80 tracking-wide uppercase text-center">
+                Press to Report Emergency
+            </p>
+</section>
+<!-- Quick Actions Row - Editorial Layout -->
+<section class="mt-12 grid grid-cols-2 gap-4">
+<div class="bg-surface-container rounded-3xl p-5 flex flex-col gap-4 group active:scale-95 transition-all duration-200 cursor-pointer">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary-container">assignment</span>
+</div>
+<div>
+<h3 class="text-sm font-bold text-on-surface">My Reports</h3>
+<p class="text-[11px] text-slate-500 font-medium">Track active cases</p>
+</div>
+</div>
+<div class="bg-surface-container rounded-3xl p-5 flex flex-col gap-4 group active:scale-95 transition-all duration-200 cursor-pointer">
+<div class="w-10 h-10 rounded-xl bg-surface-container-high flex items-center justify-center group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-secondary group-hover:text-on-secondary-container">help_outline</span>
+</div>
+<div>
+<h3 class="text-sm font-bold text-on-surface">How it works</h3>
+<p class="text-[11px] text-slate-500 font-medium">Safety guide</p>
+</div>
+</div>
+</section>
+<!-- Dynamic Safety Tip Card (Glassmorphism) -->
+<section class="mt-8 bg-surface-container-low rounded-3xl overflow-hidden relative min-h-[140px] flex items-end p-6 border border-outline-variant/10">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-30" data-alt="abstract geometric pattern with glowing light trails in deep navy and vibrant red colors representing safety and connectivity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWIo0DEqGM2WsofK7rd24HRjp0MSuGUJwYiKTEeNUy45-LC6a8MtEd1rXNlrCvByeDbsdFC-fXRmzlvWxrwBBGVQIJ1TgywcYueyEhcXnZ7VmBQVKkj0brRuHjow-gkkMIl19nFIT5WqAjhCTPa_SajNu9Xgk9a-xTXSL8qb8G_kD8OLsj8o3ywfbsbyHZmwodNXXjJ_Sl2Ifo3692kfL7GJYzCqvFDLloXFK_iXTnUIf-UoOnuLtYekta21HTAD9hggZ-g3-zDTg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-surface-container/60 to-transparent"></div>
+</div>
+<div class="relative z-10 flex flex-col gap-1">
+<span class="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">Safety Tip</span>
+<h4 class="text-on-surface font-semibold text-lg leading-snug">Keep emergency contacts updated for faster response.</h4>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 pb-safe bg-[#132030] h-[70px] shadow-[0_-12px_30px_rgba(13,27,42,0.4)]">
+<!-- Home Active -->
+<a class="flex flex-col items-center justify-center bg-[#1e2b3b] text-[#ffb3ac] rounded-2xl px-4 py-2 active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home_health</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Home</span>
+</a>
+<!-- Reports -->
+<a class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 hover:bg-[#1e2b3b] transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Reports</span>
+</a>
+<!-- Alerts -->
+<a class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 hover:bg-[#1e2b3b] transition-colors active:scale-95 duration-200 relative" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Alerts</span>
+<!-- Alert Badge -->
+<span class="absolute top-2 right-5 w-2 h-2 bg-primary-container rounded-full"></span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 hover:bg-[#1e2b3b] transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Voice Report - RakshaNow</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Noto+Sans+Devanagari:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#061423",
+                    "inverse-primary": "#ba1a20",
+                    "inverse-surface": "#d6e4f9",
+                    "error-container": "#93000a",
+                    "surface-tint": "#ffb3ac",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "on-error": "#690005",
+                    "surface-container-highest": "#283646",
+                    "on-secondary": "#003921",
+                    "on-primary-fixed": "#410003",
+                    "surface": "#061423",
+                    "surface-container": "#132030",
+                    "on-surface-variant": "#e4beba",
+                    "on-primary-fixed-variant": "#930010",
+                    "surface-container-high": "#1e2b3b",
+                    "secondary-fixed": "#92f7be",
+                    "primary-container": "#d32f2f",
+                    "tertiary-container": "#c54144",
+                    "on-surface": "#d6e4f9",
+                    "on-tertiary": "#68000f",
+                    "surface-container-lowest": "#020f1e",
+                    "on-primary-container": "#fff2f0",
+                    "secondary": "#76daa3",
+                    "surface-bright": "#2d3a4a",
+                    "on-secondary-fixed": "#002111",
+                    "background": "#061423",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#8c1520",
+                    "secondary-fixed-dim": "#76daa3",
+                    "tertiary-fixed-dim": "#ffb3b0",
+                    "secondary-container": "#038051",
+                    "primary": "#ffb3ac",
+                    "on-secondary-container": "#d2ffe0",
+                    "outline-variant": "#5b403d",
+                    "on-tertiary-container": "#fff1f0",
+                    "on-primary": "#680008",
+                    "on-background": "#d6e4f9",
+                    "outline": "#ab8985",
+                    "on-tertiary-fixed": "#410006",
+                    "tertiary-fixed": "#ffdad8",
+                    "tertiary": "#ffb3b0",
+                    "error": "#ffb4ab",
+                    "inverse-on-surface": "#243141",
+                    "primary-fixed": "#ffdad6",
+                    "surface-variant": "#283646",
+                    "surface-container-low": "#0f1c2c",
+                    "on-secondary-fixed-variant": "#005232"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #061423; }
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .waveform-bar {
+            width: 4px;
+            border-radius: 2px;
+            background-color: #ffb3ac;
+            margin: 0 2px;
+        }
+        .glass-panel {
+            background: rgba(30, 43, 59, 0.4);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 179, 172, 0.1);
+        }
+        .sos-gradient {
+            background: linear-gradient(135deg, #ffb3ac 0%, #d32f2f 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar - Small Type -->
+<header class="bg-[#132030] flex flex-row items-center px-4 w-full justify-between h-[52px] sticky top-0 z-50">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[#ffb3ac]">arrow_back</span>
+</button>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold tracking-tight text-[#ffb3ac] text-lg">Voice Report</h1>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-[#ffb3ac]">more_vert</span>
+</div>
+</header>
+<!-- Content Canvas -->
+<main class="flex-1 flex flex-col px-6 py-4">
+<!-- GPS Bar / Location Context -->
+<div class="glass-panel rounded-xl p-3 flex items-center gap-3 mb-8">
+<div class="bg-secondary-container/20 p-2 rounded-lg">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] font-label uppercase tracking-widest text-slate-400">Live GPS Location</span>
+<span class="text-xs font-medium text-on-surface">Sector 42, Gurgaon • Near Cyber Hub</span>
+</div>
+<div class="ml-auto">
+<div class="w-2 h-2 rounded-full bg-secondary animate-pulse"></div>
+</div>
+</div>
+<!-- Recording State Display -->
+<div class="flex flex-col items-center justify-center flex-1 space-y-12">
+<!-- Timer & Status -->
+<div class="text-center">
+<span class="text-5xl font-extrabold tracking-tighter text-on-surface block mb-2">0:12</span>
+<span class="text-sm font-bold uppercase tracking-[0.2em] text-primary flex items-center justify-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                    Recording...
+                </span>
+</div>
+<!-- Center Record Button (Tactile Command Center Aesthetic) -->
+<div class="relative flex items-center justify-center">
+<!-- Outer Pulse Rings -->
+<div class="absolute w-[220px] h-[220px] border border-primary/10 rounded-full animate-ping"></div>
+<div class="absolute w-[190px] h-[190px] border border-primary/20 rounded-full"></div>
+<!-- Main Circular Button -->
+<button class="w-[160px] h-[160px] rounded-full sos-gradient flex items-center justify-center shadow-[0_12px_30px_rgba(211,47,47,0.4)] active:scale-90 transition-transform duration-300">
+<div class="w-[140px] h-[140px] rounded-full border-2 border-white/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-5xl text-white" style="font-variation-settings: 'FILL' 1;">mic</span>
+</div>
+</button>
+</div>
+<!-- Waveform Visualization -->
+<div class="w-full flex items-center justify-center h-16 gap-1 overflow-hidden">
+<div class="waveform-bar h-4"></div>
+<div class="waveform-bar h-8"></div>
+<div class="waveform-bar h-12"></div>
+<div class="waveform-bar h-6"></div>
+<div class="waveform-bar h-10"></div>
+<div class="waveform-bar h-14"></div>
+<div class="waveform-bar h-8"></div>
+<div class="waveform-bar h-4"></div>
+<div class="waveform-bar h-12"></div>
+<div class="waveform-bar h-16 bg-primary-fixed"></div>
+<div class="waveform-bar h-10"></div>
+<div class="waveform-bar h-14"></div>
+<div class="waveform-bar h-6"></div>
+<div class="waveform-bar h-12"></div>
+<div class="waveform-bar h-8"></div>
+<div class="waveform-bar h-4"></div>
+<div class="waveform-bar h-10"></div>
+<div class="waveform-bar h-6"></div>
+</div>
+</div>
+<!-- Meta Information Card -->
+<div class="bg-surface-container rounded-2xl p-5 mb-8 border border-white/5">
+<h3 class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-4">Voice Context Analysis</h3>
+<div class="flex items-start gap-4">
+<div class="flex-1">
+<p class="text-sm leading-relaxed text-on-surface-variant italic">
+                        "There is a crowd gathering near the west entrance of the station. Some people look agitated..."
+                    </p>
+</div>
+<div class="bg-surface-container-high px-2 py-1 rounded text-[10px] font-bold text-primary border border-primary/20">
+                    AI TRANSCRIBING
+                </div>
+</div>
+</div>
+<!-- Primary Action Button -->
+<button class="w-full h-[56px] sos-gradient rounded-2xl flex items-center justify-center gap-3 active:scale-95 transition-transform shadow-[0_12px_30px_rgba(211,47,47,0.3)]">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">send</span>
+<span class="text-white font-headline font-extrabold text-lg uppercase tracking-wider">Submit Voice Report</span>
+</button>
+</main>
+<!-- Bottom Navigation Bar - From JSON Anchors -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 pb-safe bg-[#132030] h-[70px] shadow-[0_-12px_30px_rgba(13,27,42,0.4)]">
+<a class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 opacity-80 transition-opacity active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined">home_health</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#1e2b3b] text-[#ffb3ac] rounded-2xl px-4 py-2 active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">assignment</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Reports</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 opacity-80 transition-opacity active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Alerts</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 opacity-80 transition-opacity active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+<!-- Bottom Padding for Nav Shell -->
+<div class="h-[70px] w-full"></div>
+</body></html>

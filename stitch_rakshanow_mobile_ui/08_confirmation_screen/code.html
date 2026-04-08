@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RakshaNow - Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+Devanagari:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#061423",
+                    "inverse-primary": "#ba1a20",
+                    "inverse-surface": "#d6e4f9",
+                    "error-container": "#93000a",
+                    "surface-tint": "#ffb3ac",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "on-error": "#690005",
+                    "surface-container-highest": "#283646",
+                    "on-secondary": "#003921",
+                    "on-primary-fixed": "#410003",
+                    "surface": "#061423",
+                    "surface-container": "#132030",
+                    "on-surface-variant": "#e4beba",
+                    "on-primary-fixed-variant": "#930010",
+                    "surface-container-high": "#1e2b3b",
+                    "secondary-fixed": "#92f7be",
+                    "primary-container": "#d32f2f",
+                    "tertiary-container": "#c54144",
+                    "on-surface": "#d6e4f9",
+                    "on-tertiary": "#68000f",
+                    "surface-container-lowest": "#020f1e",
+                    "on-primary-container": "#fff2f0",
+                    "secondary": "#76daa3",
+                    "surface-bright": "#2d3a4a",
+                    "on-secondary-fixed": "#002111",
+                    "background": "#061423",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#8c1520",
+                    "secondary-fixed-dim": "#76daa3",
+                    "tertiary-fixed-dim": "#ffb3b0",
+                    "secondary-container": "#038051",
+                    "primary": "#ffb3ac",
+                    "on-secondary-container": "#d2ffe0",
+                    "outline-variant": "#5b403d",
+                    "on-tertiary-container": "#fff1f0",
+                    "on-primary": "#680008",
+                    "on-background": "#d6e4f9",
+                    "outline": "#ab8985",
+                    "on-tertiary-fixed": "#410006",
+                    "tertiary-fixed": "#ffdad8",
+                    "tertiary": "#ffb3b0",
+                    "error": "#ffb4ab",
+                    "inverse-on-surface": "#243141",
+                    "primary-fixed": "#ffdad6",
+                    "surface-variant": "#283646",
+                    "surface-container-low": "#0f1c2c",
+                    "on-secondary-fixed-variant": "#005232"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #061423;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- Top App Bar -->
+<header class="flex flex-row items-center px-4 w-full justify-between bg-[#061423] h-[52px] sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<button class="opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[#ffb3ac]">arrow_back</span>
+</button>
+<h1 class="text-xl font-extrabold text-[#ffb3ac] tracking-tighter">RakshaNow</h1>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400">help_outline</span>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center justify-center px-6 pb-24 max-w-md mx-auto w-full">
+<!-- Success State Header -->
+<div class="mb-12 text-center">
+<div class="relative inline-flex items-center justify-center mb-8">
+<!-- Outer Pulse Rings -->
+<div class="absolute w-24 h-24 bg-secondary-container/20 rounded-full scale-125"></div>
+<div class="absolute w-20 h-20 bg-secondary-container/30 rounded-full scale-110"></div>
+<!-- Main Circle -->
+<div class="w-16 h-16 border-4 border-secondary rounded-full flex items-center justify-center bg-surface-container-lowest shadow-[0_0_40px_rgba(3,128,81,0.3)]">
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<h2 class="text-[26px] font-extrabold leading-tight tracking-tight text-on-surface mb-2">Emergency Reported!</h2>
+<p class="text-slate-400 text-sm font-medium">Your request has been dispatched to the nearest command center.</p>
+</div>
+<!-- AI Result Card (Bento Style) -->
+<div class="w-full bg-[#1A2744] rounded-3xl p-6 relative overflow-hidden border border-white/5 shadow-2xl mb-6">
+<!-- Decorative Glass Background -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 blur-[60px] rounded-full -translate-y-1/2 translate-x-1/2"></div>
+<div class="flex justify-between items-start mb-6">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/80 block mb-2">AI Diagnosis</span>
+<div class="flex gap-2">
+<div class="bg-primary-container text-on-primary-container px-3 py-1 rounded-lg flex items-center gap-1.5 shadow-lg">
+<span class="material-symbols-outlined text-sm">local_fire_department</span>
+<span class="text-xs font-bold tracking-wide">🔥 FIRE</span>
+</div>
+<div class="bg-primary-container/30 border border-primary-container text-primary-fixed-dim px-3 py-1 rounded-lg flex items-center gap-1.5">
+<span class="text-[10px] font-black tracking-widest">CRITICAL</span>
+</div>
+</div>
+</div>
+<div class="text-right">
+<span class="text-[10px] font-bold text-slate-500 block">INCIDENT ID</span>
+<span class="text-xs font-mono font-bold text-slate-300">#RN2025001</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="bg-surface/40 backdrop-blur-md p-4 rounded-2xl border border-white/5">
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">Recommended Service</span>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-primary/20 rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl">fire_truck</span>
+</div>
+<span class="text-lg font-bold text-on-surface tracking-tight">🚒 Fire Brigade</span>
+</div>
+</div>
+<!-- Progress/Timeline Strip -->
+<div class="flex items-center gap-3 px-1">
+<div class="flex-1 h-1.5 bg-secondary-container/20 rounded-full overflow-hidden">
+<div class="h-full w-2/3 bg-secondary rounded-full"></div>
+</div>
+<span class="text-[10px] font-bold text-secondary tracking-widest uppercase">ETA: 4 MINS</span>
+</div>
+</div>
+</div>
+<!-- Green Info Strip -->
+<div class="w-full bg-secondary-container/20 border border-secondary/20 rounded-2xl p-4 flex items-center gap-4 mb-10">
+<div class="w-8 h-8 bg-secondary/20 rounded-full flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-secondary text-lg">verified_user</span>
+</div>
+<p class="text-xs font-semibold text-secondary-container leading-relaxed">
+                Stay in a safe location. Your live coordinates are being shared with the responders.
+            </p>
+</div>
+<!-- Action Buttons -->
+<div class="w-full space-y-4">
+<button class="w-full h-[52px] bg-gradient-to-br from-primary to-primary-container rounded-2xl text-on-primary font-extrabold text-sm uppercase tracking-widest shadow-[0_12px_30px_rgba(211,47,47,0.3)] active:scale-95 duration-200">
+                Go to Home
+            </button>
+<button class="w-full h-[52px] bg-transparent border-2 border-outline-variant/30 text-on-surface font-bold text-sm uppercase tracking-widest hover:bg-white/5 active:scale-95 duration-200 rounded-2xl">
+                Report Another
+            </button>
+</div>
+</main>
+<!-- Bottom Nav Bar (Suppressed on focused screens, but following requested shell visibility rules: 
+         This is a 'Confirmation' screen which typically implies a task-focused end. 
+         However, the system rules say to exclude if it's transactional/success. 
+         I will suppress as per: "Automatic Suppression: You MUST exclude the navigation shell if the page intent is: Login, Success/Confirmation" -->
+<!-- Decorative Map Background (Faded) -->
+<div class="fixed inset-0 -z-10 opacity-10 pointer-events-none">
+<img class="w-full h-full object-cover grayscale invert" data-alt="abstract dark satellite map view of an urban city grid with glowing data points and subtle topographical lines" data-location="Mumbai" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuDAgGzslsN0SUbhOZAHnkFKwwkrt9ktvYqVaSEv3ypg72AVc4xfneZLFSpTk6F6HPZB0T1NpXmecWvpz92rWQ7sl0GJ7TMsMkNp8DR_4G8gxZrX04F3XNXz9t5Ddv1XU4r9S67bjwTGGRTEajJ5RIEQtISGrECiOo6ag_iD37H2ksPDT0e0f-987mfNEnwlSKpwz5G7K9WT5d1If8oOJorRhYfoXCpyJg70z3irK_IJbXiAIvcj2kIThp2DO6Z8wkLf_DUjOY8YE"/>
+</div>
+</body></html>

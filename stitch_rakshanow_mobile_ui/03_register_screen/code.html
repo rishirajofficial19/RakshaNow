@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RakshaNow - Register</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+Devanagari:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#061423",
+                    "inverse-primary": "#ba1a20",
+                    "inverse-surface": "#d6e4f9",
+                    "error-container": "#93000a",
+                    "surface-tint": "#ffb3ac",
+                    "primary-fixed-dim": "#ffb3ac",
+                    "on-error": "#690005",
+                    "surface-container-highest": "#283646",
+                    "on-secondary": "#003921",
+                    "on-primary-fixed": "#410003",
+                    "surface": "#061423",
+                    "surface-container": "#132030",
+                    "on-surface-variant": "#e4beba",
+                    "on-primary-fixed-variant": "#930010",
+                    "surface-container-high": "#1e2b3b",
+                    "secondary-fixed": "#92f7be",
+                    "primary-container": "#d32f2f",
+                    "tertiary-container": "#c54144",
+                    "on-surface": "#d6e4f9",
+                    "on-tertiary": "#68000f",
+                    "surface-container-lowest": "#020f1e",
+                    "on-primary-container": "#fff2f0",
+                    "secondary": "#76daa3",
+                    "surface-bright": "#2d3a4a",
+                    "on-secondary-fixed": "#002111",
+                    "background": "#061423",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#8c1520",
+                    "secondary-fixed-dim": "#76daa3",
+                    "tertiary-fixed-dim": "#ffb3b0",
+                    "secondary-container": "#038051",
+                    "primary": "#ffb3ac",
+                    "on-secondary-container": "#d2ffe0",
+                    "outline-variant": "#5b403d",
+                    "on-tertiary-container": "#fff1f0",
+                    "on-primary": "#680008",
+                    "on-background": "#d6e4f9",
+                    "outline": "#ab8985",
+                    "on-tertiary-fixed": "#410006",
+                    "tertiary-fixed": "#ffdad8",
+                    "tertiary": "#ffb3b0",
+                    "error": "#ffb4ab",
+                    "inverse-on-surface": "#243141",
+                    "primary-fixed": "#ffdad6",
+                    "surface-variant": "#283646",
+                    "surface-container-low": "#0f1c2c",
+                    "on-secondary-fixed-variant": "#005232"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #061423; /* surface base */
+        }
+        .register-card {
+            background-color: #132030; /* surface-container from config */
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+        .sos-gradient {
+            background: linear-gradient(135deg, #ffb3ac 0%, #d32f2f 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar from Shared Components JSON -->
+<header class="bg-[#061423] text-[#ffb3ac] font-['Plus_Jakarta_Sans'] font-bold tracking-tight w-full h-[52px] bg-[#132030] flex flex-row items-center px-4 w-full justify-between z-50">
+<div class="flex items-center gap-4">
+<button class="opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[#ffb3ac]">arrow_back</span>
+</button>
+<h1 class="text-xl font-extrabold text-[#ffb3ac] tracking-tighter">RakshaNow</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-slate-400 text-sm font-medium">Step 1 of 2</span>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center p-4 py-8">
+<!-- Register Card -->
+<div class="w-full max-w-md register-card rounded-[20px] p-8 relative overflow-hidden">
+<!-- Decorative Subtle Light Mesh -->
+<div class="absolute -top-24 -right-24 w-48 h-48 bg-primary/10 rounded-full blur-[60px]"></div>
+<div class="relative z-10">
+<div class="mb-8">
+<h2 class="text-3xl font-extrabold tracking-tight text-on-surface mb-2">Create Account</h2>
+<p class="text-on-surface-variant text-sm">Join the network and stay protected.</p>
+</div>
+<!-- Role Selector -->
+<div class="flex p-1.5 bg-surface-container-lowest rounded-full mb-8 border border-outline-variant/10">
+<button class="flex-1 py-3 px-4 rounded-full text-sm font-bold tracking-widest uppercase transition-all duration-300 sos-gradient text-on-primary-container shadow-lg">
+                        Citizen
+                    </button>
+<button class="flex-1 py-3 px-4 rounded-full text-sm font-bold tracking-widest uppercase transition-all duration-300 text-slate-400 hover:text-on-surface">
+                        Responder
+                    </button>
+</div>
+<form class="space-y-6">
+<!-- Name Input -->
+<div class="group">
+<label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 mb-2 ml-1">Full Name</label>
+<div class="relative h-[52px] bg-surface-container-lowest rounded-xl flex items-center px-4 border border-transparent group-focus-within:border-primary/40 transition-all">
+<span class="material-symbols-outlined text-slate-500 mr-3">person</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface placeholder:text-slate-600 font-medium" placeholder="Enter your name" type="text"/>
+</div>
+</div>
+<!-- Phone Input -->
+<div class="group">
+<label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 mb-2 ml-1">Phone Number</label>
+<div class="relative h-[52px] bg-surface-container-lowest rounded-xl flex items-center px-4 border border-transparent group-focus-within:border-primary/40 transition-all">
+<span class="material-symbols-outlined text-slate-500 mr-3">call</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface placeholder:text-slate-600 font-medium" placeholder="+91 00000 00000" type="tel"/>
+</div>
+</div>
+<!-- Email Input -->
+<div class="group">
+<label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 mb-2 ml-1">Email Address</label>
+<div class="relative h-[52px] bg-surface-container-lowest rounded-xl flex items-center px-4 border border-transparent group-focus-within:border-primary/40 transition-all">
+<span class="material-symbols-outlined text-slate-500 mr-3">mail</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface placeholder:text-slate-600 font-medium" placeholder="name@example.com" type="email"/>
+</div>
+</div>
+<!-- Password Field Group -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="group">
+<label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 mb-2 ml-1">Password</label>
+<div class="relative h-[52px] bg-surface-container-lowest rounded-xl flex items-center px-4 border border-transparent group-focus-within:border-primary/40 transition-all">
+<span class="material-symbols-outlined text-slate-500 mr-3">lock</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface placeholder:text-slate-600 font-medium" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="group">
+<label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 mb-2 ml-1">Confirm</label>
+<div class="relative h-[52px] bg-surface-container-lowest rounded-xl flex items-center px-4 border border-transparent group-focus-within:border-primary/40 transition-all">
+<span class="material-symbols-outlined text-slate-500 mr-3">verified_user</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-on-surface placeholder:text-slate-600 font-medium" placeholder="••••••••" type="password"/>
+</div>
+</div>
+</div>
+<div class="pt-4">
+<button class="w-full h-[52px] rounded-2xl sos-gradient text-on-primary-container font-bold text-base shadow-[0_12px_30px_rgba(211,47,47,0.3)] active:scale-95 transition-transform flex items-center justify-center gap-2" type="submit">
+                            Register
+                            <span class="material-symbols-outlined">how_to_reg</span>
+</button>
+</div>
+</form>
+<div class="mt-8 text-center">
+<p class="text-on-surface-variant text-sm font-medium">
+                        Already have an account? 
+                        <a class="text-primary hover:text-surface-tint font-bold transition-colors ml-1" href="#">Login</a>
+</p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Suppressed for Transactional Screen (Register) as per Shared Components Logic -->
+<!-- Map Background Preview (Asymmetric Design Element) -->
+<div class="fixed bottom-0 right-0 w-64 h-64 opacity-10 pointer-events-none translate-x-1/4 translate-y-1/4">
+<img class="w-full h-full object-cover rounded-full" data-alt="abstract tech-style map layout of an urban city with thin glowing lines on a dark navy background" data-location="New Delhi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwL1IBB7IhZ7e5MWoiQGmyq-DR75c_Sye7VIryaVQkh8haFZwzGwviWR7Y40kYWajOZrnsDfOXS5Buhq6KZvRVTf4kgN9Q9hcb9RzWSpbJ8xuTTte88XEmv7o-Els_S0h8rYDbvnK_bwQ041nRpp7J8TAM-fxy_1Q6YIgjNFH8udPjT-2EPvgGaEwV6nBYPL8HhgJD_IZIX8D8IQIU01CGBxLAvUML2Kd8j3Nd7E6mMIbY846P3TxCSPETwHZE-wr0pQrqed1rBWQ"/>
+</div>
+</body></html>

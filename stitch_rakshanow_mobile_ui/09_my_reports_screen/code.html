@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>RakshaNow - My Reports</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+Devanagari:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-dim": "#061423",
+            "inverse-primary": "#ba1a20",
+            "inverse-surface": "#d6e4f9",
+            "error-container": "#93000a",
+            "surface-tint": "#ffb3ac",
+            "primary-fixed-dim": "#ffb3ac",
+            "on-error": "#690005",
+            "surface-container-highest": "#283646",
+            "on-secondary": "#003921",
+            "on-primary-fixed": "#410003",
+            "surface": "#061423",
+            "surface-container": "#132030",
+            "on-surface-variant": "#e4beba",
+            "on-primary-fixed-variant": "#930010",
+            "surface-container-high": "#1e2b3b",
+            "secondary-fixed": "#92f7be",
+            "primary-container": "#d32f2f",
+            "tertiary-container": "#c54144",
+            "on-surface": "#d6e4f9",
+            "on-tertiary": "#68000f",
+            "surface-container-lowest": "#020f1e",
+            "on-primary-container": "#fff2f0",
+            "secondary": "#76daa3",
+            "surface-bright": "#2d3a4a",
+            "on-secondary-fixed": "#002111",
+            "background": "#061423",
+            "on-error-container": "#ffdad6",
+            "on-tertiary-fixed-variant": "#8c1520",
+            "secondary-fixed-dim": "#76daa3",
+            "tertiary-fixed-dim": "#ffb3b0",
+            "secondary-container": "#038051",
+            "primary": "#ffb3ac",
+            "on-secondary-container": "#d2ffe0",
+            "outline-variant": "#5b403d",
+            "on-tertiary-container": "#fff1f0",
+            "on-primary": "#680008",
+            "on-background": "#d6e4f9",
+            "outline": "#ab8985",
+            "on-tertiary-fixed": "#410006",
+            "tertiary-fixed": "#ffdad8",
+            "tertiary": "#ffb3b0",
+            "error": "#ffb4ab",
+            "inverse-on-surface": "#243141",
+            "primary-fixed": "#ffdad6",
+            "surface-variant": "#283646",
+            "surface-container-low": "#0f1c2c",
+            "on-secondary-fixed-variant": "#005232"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Plus Jakarta Sans"],
+            "label": ["Plus Jakarta Sans"]
+          }
+        },
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #061423;
+    }
+    .accent-strip {
+      width: 6px;
+      height: 100%;
+      border-radius: 4px 0 0 4px;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-24">
+<!-- Top AppBar -->
+<nav class="flex flex-row items-center px-4 w-full justify-between bg-[#132030] h-[52px] sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<button class="active:scale-95 duration-200 opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[#ffb3ac]">arrow_back</span>
+</button>
+<h1 class="text-xl font-extrabold text-[#ffb3ac] tracking-tighter">My Reports</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-400">filter_list</span>
+</div>
+</nav>
+<!-- Content Canvas -->
+<main class="px-6 py-8 flex flex-col gap-6">
+<!-- Report Card 1: Fire -->
+<div class="bg-[#1A2744] rounded-[16px] overflow-hidden flex relative min-h-[140px] shadow-lg">
+<div class="accent-strip bg-[#ff0000]"></div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h2 class="text-on-surface font-bold text-lg leading-tight">Residential Fire Alert</h2>
+<div class="flex items-center gap-2 mt-1 opacity-70">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<p class="text-[12px] font-medium">Bandra West, Mumbai</p>
+</div>
+</div>
+<span class="bg-error-container text-on-error-container text-[10px] font-bold px-2 py-1 rounded-full tracking-wider uppercase">CRITICAL</span>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2 leading-relaxed mt-2">Smoke detected on 4th floor. Emergency sensors triggered at 14:05.</p>
+<div class="flex justify-between items-center mt-4">
+<span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest">12 MIN AGO</span>
+<div class="flex items-center gap-1 text-primary">
+<span class="text-[12px] font-bold">View Details</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Report Card 2: Medical -->
+<div class="bg-[#1A2744] rounded-[16px] overflow-hidden flex relative min-h-[140px] shadow-lg">
+<div class="accent-strip bg-[#ffb3ac]"></div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h2 class="text-on-surface font-bold text-lg leading-tight">Medical Emergency</h2>
+<div class="flex items-center gap-2 mt-1 opacity-70">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<p class="text-[12px] font-medium">Cyber Hub, Gurugram</p>
+</div>
+</div>
+<span class="bg-[#1e2b3b] text-[#ffb3ac] border border-[#ffb3ac]/20 text-[10px] font-bold px-2 py-1 rounded-full tracking-wider uppercase">Dispatched</span>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2 leading-relaxed mt-2">Cardiac distress reported by passerby. First responder unit 4B is en route.</p>
+<div class="flex justify-between items-center mt-4">
+<span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest">45 MIN AGO</span>
+<div class="flex items-center gap-1 text-primary">
+<span class="text-[12px] font-bold">View Details</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Report Card 3: Accident -->
+<div class="bg-[#1A2744] rounded-[16px] overflow-hidden flex relative min-h-[140px] shadow-lg">
+<div class="accent-strip bg-[#1B8A5A]"></div>
+<div class="p-5 flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h2 class="text-on-surface font-bold text-lg leading-tight">Traffic Incident</h2>
+<div class="flex items-center gap-2 mt-1 opacity-70">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<p class="text-[12px] font-medium">Ring Road, Delhi</p>
+</div>
+</div>
+<span class="bg-secondary-container text-on-secondary-container text-[10px] font-bold px-2 py-1 rounded-full tracking-wider uppercase">Resolved</span>
+</div>
+<p class="text-sm text-on-surface-variant line-clamp-2 leading-relaxed mt-2">Minor collision cleared. Towing services completed. Area marked as safe.</p>
+<div class="flex justify-between items-center mt-4">
+<span class="text-[11px] font-bold text-slate-400 uppercase tracking-widest">3 HOURS AGO</span>
+<div class="flex items-center gap-1 text-primary">
+<span class="text-[12px] font-bold">View History</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Stats -->
+<footer class="mt-4 flex flex-col items-center justify-center gap-2">
+<p class="text-[11px] font-bold text-slate-500 uppercase tracking-[0.2em]">Showing 3 of 3 reports</p>
+<div class="w-12 h-1 bg-surface-container-highest rounded-full opacity-30"></div>
+</footer>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 pb-safe bg-[#132030] h-[70px] shadow-[0_-12px_30px_rgba(13,27,42,0.4)]">
+<button class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 active:scale-95 duration-200">
+<span class="material-symbols-outlined mb-1">home_health</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest">Home</span>
+</button>
+<!-- Active State: Reports -->
+<button class="flex flex-col items-center justify-center bg-[#1e2b3b] text-[#ffb3ac] rounded-2xl px-4 py-2 active:scale-95 duration-200">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">assignment</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest">Reports</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 active:scale-95 duration-200">
+<span class="material-symbols-outlined mb-1">notifications</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest">Alerts</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-500 px-4 py-2 active:scale-95 duration-200">
+<span class="material-symbols-outlined mb-1">account_circle</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold uppercase tracking-widest">Profile</span>
+</button>
+</nav>
+</body></html>
